@@ -4,6 +4,7 @@
 > 完全在浏览器中运行的假聊天截图生成工具 — 无需服务器，无需 API。
 
 ---
+<img width="3836" height="1947" alt="image" src="https://github.com/user-attachments/assets/6143bc5c-978d-4563-bd7f-e4b1cf126d2b" />
 
 ## User Manual (English)
 
